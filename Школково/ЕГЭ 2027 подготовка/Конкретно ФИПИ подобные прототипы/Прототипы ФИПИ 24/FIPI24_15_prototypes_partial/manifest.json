@@ -1,0 +1,137 @@
+[
+  {
+    "number": 1,
+    "code": "6AB929",
+    "task": "Цифры 0–9 и заглавные латинские буквы. Найдите максимальную длину фрагмента, начинающегося с G, не содержащего других G и включающего ровно 45 нечётных цифр.",
+    "answer": 76,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/6AB929.zip",
+    "filename": "01_6AB929.txt",
+    "answer_source": "https://ege-fipi.ru/tasks/EGEINF6AB929"
+  },
+  {
+    "number": 2,
+    "code": "E74424",
+    "task": "Алфавит: Q, R, W, 1, 2, 4. Найдите максимальную длину непрерывного фрагмента, в котором буквы и цифры чередуются (две буквы или две цифры не могут соседствовать).",
+    "answer": 17,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/E74424.zip",
+    "filename": "02_E74424.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 3,
+    "code": "5605A0",
+    "task": "Цифры 0–9 и заглавные латинские буквы. Найдите минимальную длину фрагмента с не менее чем 110 вхождениями 2025 и ровно 90 буквами W.",
+    "answer": 780,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/5605A0.zip",
+    "filename": "03_5605A0.txt",
+    "answer_source": "https://ege-fipi.ru/tasks/EGEINF5605A0"
+  },
+  {
+    "number": 4,
+    "code": "361E52",
+    "task": "Алфавит: A, B, C, D, E, F. Найдите максимальную длину фрагмента с ровно 160 вхождениями пары CD.",
+    "answer": 9712,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/361E52.zip",
+    "filename": "04_361E52.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 5,
+    "code": "c6FBAB",
+    "task": "Цифры 0–9 и заглавные латинские буквы. Найдите максимальную длину фрагмента, начинающегося с N, не содержащего других N и включающего ровно 55 цифр.",
+    "answer": 132,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/c6FBAB.zip",
+    "filename": "05_C6FBAB.txt",
+    "answer_source": "https://ege-fipi.ru/tasks/EGEINFC6FBAB"
+  },
+  {
+    "number": 6,
+    "code": "CF38C4",
+    "task": "Алфавит: 0, 2, 3, 4, 5, минус и *. Найдите максимальную длину корректного арифметического выражения с целыми неотрицательными числами. Два оператора подряд запрещены; ведущие нули запрещены; число 0 записывается без знака.",
+    "answer": 569,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/CF38C4.zip",
+    "filename": "06_CF38C4.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 7,
+    "code": "79Dec1",
+    "task": "Цифры 0–9 и заглавные латинские буквы. Найдите максимальную длину фрагмента, заканчивающегося на 2025, с не менее чем 140 буквами Y и ровно 50 вхождениями 2025.",
+    "answer": 938,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/79Dec1.zip",
+    "filename": "07_79DEC1.txt",
+    "answer_source": "https://ege-fipi.ru/tasks/EGEINF79DEC1"
+  },
+  {
+    "number": 8,
+    "code": "3380E0",
+    "task": "Алфавит: A, B, C, D, E, F. Найдите максимальную длину фрагмента с ровно 100 вхождениями пары AB.",
+    "answer": 750,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/3380E0.zip",
+    "filename": "08_3380E0.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 9,
+    "code": "931D9C",
+    "task": "Цифры 0–9 и заглавные латинские буквы. Найдите фрагмент, представляющий максимальное чётное число в системе счисления с основанием 14 (цифры 0–9, A–D). Ответ — число значащих цифр этого числа.",
+    "answer": 2598,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/931D9C.zip",
+    "filename": "09_931D9C.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 10,
+    "code": "C2DB39",
+    "task": "Алфавит: A, B, C, D, E, F. Найдите максимальную длину фрагмента с не более чем 140 вхождениями пары CD.",
+    "answer": 6413,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/C2DB39.zip",
+    "filename": "10_C2DB39.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 11,
+    "code": "D6DFe2",
+    "task": "Цифры 0–9 и заглавные латинские буквы. Найдите максимальную длину фрагмента с не менее чем 90 вхождениями 2025 и ровно 80 буквами Y.",
+    "answer": 2981,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/D6DFe2.zip",
+    "filename": "11_D6DFE2.txt",
+    "answer_source": "https://ege-fipi.ru/tasks/EGEINFD6DFE2"
+  },
+  {
+    "number": 12,
+    "code": "199381",
+    "task": "Алфавит: A, B, C, D, E, F. Найдите минимальную длину фрагмента с ровно 220 вхождениями пары AB.",
+    "answer": 1088,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/199381.zip",
+    "filename": "12_199381.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 13,
+    "code": "4FD865",
+    "task": "Цифры 0–9 и заглавные латинские буквы. Найдите максимальную длину фрагмента, начинающегося с чётной цифры, не содержащего других чётных цифр и включающего ровно 30 букв W.",
+    "answer": 109,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/4FD865.zip",
+    "filename": "13_4FD865.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 14,
+    "code": "2B1F8E",
+    "task": "Алфавит: 0, 7, 8, 9, минус и *. Найдите максимальную длину корректного арифметического выражения с целыми неотрицательными числами. Два оператора подряд запрещены; ведущие нули запрещены; число 0 записывается без знака.",
+    "answer": 111,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/2B1F8E.zip",
+    "filename": "14_2B1F8E.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  },
+  {
+    "number": 15,
+    "code": "2AB916",
+    "task": "Алфавит: A, B, C, D, E, F. Найдите максимальную длину фрагмента с не более чем 110 вхождениями пары AB.",
+    "answer": 628,
+    "url": "https://gdzotvet.ru/images/informatika/ege24/2AB916.zip",
+    "filename": "15_2AB916.txt",
+    "answer_source": "https://gdzotvet.ru/oge-ege/informatika/1338-zadanie-24-ege-po-informatike-s-otvetami-fipi-poisk-maksimalnoj-podstroki"
+  }
+]
